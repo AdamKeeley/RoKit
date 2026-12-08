@@ -10,11 +10,12 @@ layout: default
 
 ## OaDs
 
-[Abandoned Outpost](maps/oad/aban_outpost.gif)  
-[Castle of Darkness](maps/oad/CastleofDarkness.jpg)  
-[Catacombs](maps/oad/catacombs.gif)  
-[Draishton Manor](maps/oad/manor.gif)  
-[Hyssa Shrine](maps/oad/hyssas_shrine.gif)  
-[Hermit's Mountain Mines](maps/oad/mines.gif)  
-[Hermit's Mountain Peak](maps/oad/mountain.gif)  
+|Item|Location|
+|---|---|
+|Magical Staff|[Abandoned Outpost](maps/oad/aban_outpost.gif)|  
+|Bone Sword|[Castle of Darkness](maps/oad/CastleofDarkness.jpg)|  
+|Vladimir Cloak?|[Catacombs](maps/oad/catacombs.gif)|  
+|Mask of Valest|[Draishton Manor](maps/oad/manor.gif)|  
+|Diamond Dagger|[Hyssa Shrine](maps/oad/hyssas_shrine.gif)|  
+|Stinger|[Hermit's Mountain Mines](maps/oad/mines.gif); [Hermit's Mountain Peak](maps/oad/mountain.gif)|  
 
